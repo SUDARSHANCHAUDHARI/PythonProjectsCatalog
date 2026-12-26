@@ -7,8 +7,8 @@ Visibility updated: 2026-12-26
 ## Summary
 
 - Repositories: 35
-- Private: 9
-- Public: 26
+- Private: 0
+- Public: 35
 - Archived: 0
 - Root README present: 35/35
 

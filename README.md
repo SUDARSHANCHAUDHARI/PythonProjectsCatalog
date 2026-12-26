@@ -1,6 +1,6 @@
 # Python Projects Catalog
 
-Private umbrella catalog for the **35** repositories in the SudarshanTechLabs **Python Projects** category.
+Catalog of the **35** repositories in the SudarshanTechLabs **Python Projects** category.
 
 ## Repositories
 
